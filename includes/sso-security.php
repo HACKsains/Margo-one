@@ -452,6 +452,7 @@ function margo_sso_ensure_schema(PDO $pdo, $force = false)
             ['admin', 'Administrator', 'Pengelola penuh Identity Provider Margo One SSO', 'navy', 'solar:shield-user-bold'],
             ['guru', 'Guru', 'Pendidik / Pengajar ekosistem Ilmuna', 'teal', 'solar:user-speak-bold'],
             ['guru_bk', 'Guru BK', 'Guru Bimbingan & Konseling — verifikasi pelanggaran & pembinaan siswa', 'gold', 'solar:shield-warning-bold'],
+            ['bendahara', 'Bendahara GSM', 'Pengelola keuangan, tagihan, pembayaran & mutasi kas GSM', 'gold', 'solar:wallet-money-bold'],
             ['orang_tua', 'Orang Tua / Wali', 'Portal monitoring orang tua/wali untuk memantau perkembangan anak', 'teal', 'solar:users-group-two-rounded-bold'],
             ['ketua_kelas', 'Ketua Kelas', 'Perwakilan kelas & koordinator siswa', 'gold', 'solar:crown-bold'],
             ['siswa', 'Siswa', 'Peserta didik ekosistem Ilmuna', 'sky', 'solar:square-academic-cap-2-bold'],

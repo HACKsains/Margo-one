@@ -154,6 +154,8 @@ function margo_learn_sync_normalize_roles(array $rawRoles, $hasGuruRow = false, 
             $norm[] = 'admin';
         } elseif (in_array($c, ['guru_bk', 'guru-bk', 'bk'], true)) {
             $norm[] = 'guru_bk';
+        } elseif (in_array($c, ['bendahara', 'bendahara_gsm', 'bendahara-gsm', 'keuangan'], true)) {
+            $norm[] = 'bendahara';
         } elseif (in_array($c, ['orang_tua', 'orang-tua', 'ortu', 'wali'], true)) {
             $norm[] = 'orang_tua';
         } elseif (in_array($c, ['guru', 'teacher', 'pendidik'], true)) {
@@ -171,6 +173,9 @@ function margo_learn_sync_normalize_roles(array $rawRoles, $hasGuruRow = false, 
         $primary = $norm[0];
         if ($primary === 'guru_bk') {
             return in_array('guru', $norm, true) ? ['guru_bk', 'guru'] : ['guru_bk'];
+        }
+        if ($primary === 'bendahara') {
+            return ['bendahara'];
         }
         if ($primary === 'orang_tua') {
             return ['orang_tua'];

@@ -168,6 +168,7 @@ function margo_sso_ensure_identity_tables(PDO $pdo)
             ['siswa',       'Siswa',            'Peserta didik aktif ekosistem Ilmuna',             'sky',     'solar:user-id-bold'],
             ['guru',        'Guru Pengampu',    'Dewan guru dan penyusun materi pembelajaran',      'emerald', 'solar:user-speak-bold'],
             ['guru_bk',     'Guru BK',          'Guru Bimbingan & Konseling dan pembinaan siswa',   'amber',   'solar:shield-warning-bold'],
+            ['bendahara',   'Bendahara GSM',    'Pengelola keuangan, tagihan & mutasi kas GSM',     'amber',   'solar:wallet-money-bold'],
             ['orang_tua',   'Orang Tua / Wali', 'Portal monitoring orang tua/wali siswa',           'emerald', 'solar:users-group-two-rounded-bold'],
         ];
         $st = $pdo->prepare("INSERT INTO `roles` (`code`, `name`, `description`, `badge_color`, `icon`) VALUES (?, ?, ?, ?, ?)");

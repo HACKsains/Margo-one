@@ -31,6 +31,7 @@ $roleNameMap = [
     'admin'       => 'Administrator',
     'guru'        => 'Guru',
     'guru_bk'     => 'Guru BK',
+    'bendahara'   => 'Bendahara GSM',
     'orang_tua'   => 'Orang Tua / Wali',
     'ketua_kelas' => 'Ketua Kelas',
     'siswa'       => 'Siswa',
